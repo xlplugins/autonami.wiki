@@ -74,9 +74,12 @@ If Contact already exists
 	}
 
 Create a CRM Contact Object. 
-* Can be used to get or update tags lists
-* Unsubscribe Contact and many other things ...
 
+	/**
+	 * Can be used to get or update tags lists
+	 * Unsubscribe Contact and many other things
+	 * Get or Update the custom field value
+	 */
 	/** Passing Contact object as argument */
 	$crm_contact = new BWFCRM_Contact( $contact );
 	
@@ -150,3 +153,84 @@ Unsubscribe Contact
 
 Get all Tags
 
+	/**
+	 * Get all Tags
+	 */
+	$all_tags = BWFCRM_Tag::get_tags();
+	/**
+	 * Output
+	[0] => Array	(
+		[ID] => 1
+		[name] => Tag Name
+		[type] => 1
+		[created_at] => 2021-07-25 04:54:08
+		[updated_at] => 
+		[data] => 
+	)
+	 */
+
+Get all Lists
+
+	/**
+	 * Get all Lists
+	 */
+	$all_tags = BWFCRM_Tag::get_tags();
+	/**
+	 * Output
+	[0] => Array	(
+		[ID] => 1
+		[name] => Tag Name
+		[type] => 1
+		[created_at] => 2021-07-25 04:54:08
+		[updated_at] => 
+		[data] => 
+	)
+	 */
+
+Get all custom fields
+
+	/**
+	 * Get all custom fields
+	 */
+	$all_fields = BWFCRM_Fields::get_custom_fields( 1, 1 );
+	/**
+	 * Output
+		[1] => Array (
+			[group_id] => 1
+			[ID] => 1
+			[name] => Field Name
+			[type] => 1
+			[meta] => Array
+			(
+			)
+			[created_at] => 2021-02-01 11:56:45
+			[slug] => new-field
+		)
+	 */
+
+Fetch Contacts
+
+	/**
+	 * Fetch Contacts by Tag(s)
+	 */
+	$data = [
+		'tags_any' => [ 30 ]
+	];
+	
+	$contacts = BWFCRM_Contact::get_contacts( '', '', '', $data );
+
+	/**
+	 * Fetch Contacts by List(s)
+	 */
+	$data = [
+		'lists_any' => [ 30 ]
+	];
+	
+	$contacts = BWFCRM_Contact::get_contacts( '', '', '', $data );
+
+	/**
+	 * Fetch Contacts by Audience(s) id or name
+	 */
+	if ( version_compare( BWFAN_PRO_VERSION, '2.0.5', '>=' ) ) {
+		$contacts = BWFCRM_Contact::get_contacts_by_audience( 'audience1' );
+	}
