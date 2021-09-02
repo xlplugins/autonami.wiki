@@ -240,3 +240,5 @@ Fetch Contacts
 	if ( version_compare( BWFAN_PRO_VERSION, '2.0.5', '>=' ) ) {
 		$contacts = BWFCRM_Contact::get_contacts_by_audience( 'audience1' );
 	}
+
+### For any other queries, write to us at https://buildwoofunnels.com/support/
