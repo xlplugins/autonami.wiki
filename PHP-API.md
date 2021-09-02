@@ -141,7 +141,13 @@ Update contact fields
 	/**
 	 * Update contact field
 	 */
-	$crm_contact->set_field_by_slug( 'address-1', 'str1' );
+	$crm_contact->set_field_by_slug( 'address-1', 'address 1 comes here' );
+	$crm_contact->set_field_by_slug( 'address-2', 'address 2 comes here' );
+	$crm_contact->set_field_by_slug( 'city', 'New York' );
+	$crm_contact->set_field_by_slug( 'postcode', '10001' );
+	$crm_contact->set_field_by_slug( 'company', 'Company Name' );
+	$crm_contact->set_field_by_slug( 'gender', 'Male' );
+	$crm_contact->set_field_by_slug( 'dob', '1990-01-07' );
 	$crm_contact->save_fields();
 
 Unsubscribe Contact
