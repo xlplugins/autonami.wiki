@@ -180,13 +180,13 @@ Get all Lists
 	/**
 	 * Get all Lists
 	 */
-	$all_tags = BWFCRM_Tag::get_tags();
+	$all_lists = BWFCRM_Lists::get_lists();
 	/**
 	 * Output
 	[0] => Array	(
 		[ID] => 1
-		[name] => Tag Name
-		[type] => 1
+		[name] => List Name
+		[type] => 2
 		[created_at] => 2021-07-25 04:54:08
 		[updated_at] => 
 		[data] => 
