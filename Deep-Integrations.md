@@ -1,1 +1,0 @@
-This document intends to capture all the 3rd Party Integrations. It's a work in progress! 
