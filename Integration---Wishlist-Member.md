@@ -14,38 +14,36 @@ We have 4 filters. Which can be used in contact filtering, audiences etc.
 
 ![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
 
+## Single Contact
+Integration brings a new tab named 'Wishlist Member' and it lists all of their membership level details.
 
-## Export Contacts
-![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
-
-## Single Contact tab
 ![](http://imgwxl.com/a/2021-10-21-13:45:38.png)
 
-### 
+## Export
+This integration adds Level status, Registration Date and Expiration Date of every contact for export.
 
-
+![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
 
 ### Exported data view
+
 ![](http://imgwxl.com/a/2021-10-21-13:15:41.png)
 
 Suppose 3 columns, then 3X3 columns. {Level} Status, {Level} Registeration Date, {Level} Expiration Date
 
 
-## Automation
-
-### 5 Events
-![](http://imgwxl.com/a/2021-10-14-17:22:17.png)
-
+## Events
+This integration adds 5 events
 * User Submits a Registration Form
 * User Added to Membership Level
 * User Removed from Membership Level
 * User Cancelled from Membership Level
 * User Membership Level Expired
 
+![](http://imgwxl.com/a/2021-10-14-17:22:17.png)
 
-### 6 Actions
-![](http://imgwxl.com/a/2021-10-14-17:40:34.png)
 
+## Actions
+This integration adds 6 actions
 * Add User Level
 * Remove User Level
 * Cancel User Level
@@ -53,15 +51,20 @@ Suppose 3 columns, then 3X3 columns. {Level} Status, {Level} Registeration Date,
 * Add User to Pay Per Post
 * Remove User from Pay Per Post
 
+![](http://imgwxl.com/a/2021-10-14-17:40:34.png)
 
-### 1 Rules
-![](http://imgwxl.com/a/2021-10-14-17:24:38.png)
-
+## Rules
+This integration adds a rule
 * Membership Level
 
+![](http://imgwxl.com/a/2021-10-14-17:24:38.png)
 
-### 6 Merge Tags
 
-* Level Name and ID - Level related event
+## Merge Tags
+This integration adds 6 rules
+
+### Level related event
+* Level Name and ID
+
 * Registration form ID, Title & Fields - Registration form event
 * Level Expiry Date - User Membership Level Expired event
