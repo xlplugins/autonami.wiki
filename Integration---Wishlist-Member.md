@@ -5,9 +5,15 @@
 
 The store owner needs to run the importer first, which will parse the existing wishlist members data and normalize the data in the Autonami wishlist member specific table.
 After that you will see the following WLM integrated features:
-* Filters (http://imgwxl.com/a/2021-10-21-12:50:50.png)
-* Export Contacts (http://imgwxl.com/a/2021-10-21-13:12:59.png)
-* Single Contact tab (http://imgwxl.com/a/2021-10-21-13:45:38.png)
+
+* Filters 
+![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
+
+* Export Contacts
+![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
+
+* Single Contact tab
+![](http://imgwxl.com/a/2021-10-21-13:45:38.png)
 
 ### 4 filters - can be used in contact filtering, audiences etc.
 
@@ -35,7 +41,8 @@ Suppose 3 columns, then 3X3 columns. {Level} Status, {Level} Registeration Date,
 * User Membership Level Expired
 
 
-### 6 Actions (http://imgwxl.com/a/2021-10-14-17:40:34.png)
+### 6 Actions
+![](http://imgwxl.com/a/2021-10-14-17:40:34.png)
 
 * Add User Level
 * Remove User Level
@@ -45,7 +52,8 @@ Suppose 3 columns, then 3X3 columns. {Level} Status, {Level} Registeration Date,
 * Remove User from Pay Per Post
 
 
-### 1 Rules (http://imgwxl.com/a/2021-10-14-17:24:38.png)
+### 1 Rules
+![](http://imgwxl.com/a/2021-10-14-17:24:38.png)
 
 * Membership Level
 
