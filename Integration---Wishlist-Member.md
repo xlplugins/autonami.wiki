@@ -70,4 +70,4 @@ This integration adds 6 rules
 * Registration form ID, Title & Fields
 
 **User Membership Level Expired event**
-Level Expiry Date
+* Level Expiry Date
