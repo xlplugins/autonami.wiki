@@ -1,1 +1,0 @@
-All new integrations detail info coming here
