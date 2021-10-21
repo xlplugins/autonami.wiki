@@ -12,7 +12,7 @@ We have 4 filters. Which can be used in contact filtering, audiences etc.
 * Registration Date
 * Expiration Date
 
-![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
+![](http://imgwxl.com/a/2021-10-21-17:17:15.png)
 
 ## Contact
 Integration brings a new tab named 'Wishlist Member' and it lists all of their membership level details.
@@ -22,7 +22,7 @@ Integration brings a new tab named 'Wishlist Member' and it lists all of their m
 ## Export
 This integration adds Level status, Registration Date and Expiration Date of every contact for export.
 
-![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
+![](http://imgwxl.com/a/2021-10-21-17:18:19.png)
 
 **Exported data view**
 
@@ -36,22 +36,22 @@ This integration adds 5 events
 * User Submits a Registration Form
 * User Added to Membership Level
 * User Removed from Membership Level
-* User Cancelled from Membership Level
+* User Membership Level Cancelled
 * User Membership Level Expired
 
-![](http://imgwxl.com/a/2021-10-14-17:22:17.png)
+![](http://imgwxl.com/a/2021-10-21-17:20:35.png)
 
 
 ## Actions
 This integration adds 6 actions
-* Add User Level
-* Remove User Level
-* Cancel User Level
-* Move User Level
 * Add User to Pay Per Post
 * Remove User from Pay Per Post
+* Add User to Level
+* Remove User from Level
+* Cancel User Level
+* Move User to Level
 
-![](http://imgwxl.com/a/2021-10-14-17:40:34.png)
+![](http://imgwxl.com/a/2021-10-21-17:21:55.png)
 
 ## Rules
 This integration adds a rule
@@ -63,11 +63,11 @@ This integration adds a rule
 ## Merge Tags
 This integration has 6 merge tags that come as per their events.
 
-* Membership Level Name {{wlm_membership_level_name}}
-* Membership Level ID {{wlm_membership_level_id}}
-* Membership Level Expire Date
-* Registration Form ID
-* Registration Form Title
-* Registration Form Fields
+* Membership Level Name {{wishlist_member_level_name}}
+* Membership Level ID {{wishlist_member_level_id}}
+* Membership Level Expire Date {{wishlist_member_level_expire_date}}
+* Registration Form ID {{wishlist_member_form_id}}
+* Registration Form Title {{wishlist_member_form_title}}
+* Registration Form Fields {{wishlist_member_form_field}}
 
 ![](http://imgwxl.com/a/2021-10-21-15:48:12.png)
