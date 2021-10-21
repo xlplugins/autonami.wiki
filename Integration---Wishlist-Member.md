@@ -14,7 +14,7 @@ We have 4 filters. Which can be used in contact filtering, audiences etc.
 
 ![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
 
-## Single Contact
+## Contact
 Integration brings a new tab named 'Wishlist Member' and it lists all of their membership level details.
 
 ![](http://imgwxl.com/a/2021-10-21-13:45:38.png)
@@ -24,11 +24,11 @@ This integration adds Level status, Registration Date and Expiration Date of eve
 
 ![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
 
-### Exported data view
+**Exported data view**
 
 ![](http://imgwxl.com/a/2021-10-21-13:15:41.png)
 
-Suppose 3 columns, then 3X3 columns. {Level} Status, {Level} Registeration Date, {Level} Expiration Date
+Suppose 3 Levels, then 3 X 3 = 9 columns. {Level} Status, {Level} Registeration Date, {Level} Expiration Date for each Level.
 
 
 ## Events
@@ -63,8 +63,11 @@ This integration adds a rule
 ## Merge Tags
 This integration adds 6 rules
 
-### Level related event
+**Level related event**
 * Level Name and ID
 
-* Registration form ID, Title & Fields - Registration form event
-* Level Expiry Date - User Membership Level Expired event
+**Registration form event**
+* Registration form ID, Title & Fields
+
+**User Membership Level Expired event**
+Level Expiry Date
