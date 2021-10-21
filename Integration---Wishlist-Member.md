@@ -1,9 +1,8 @@
-## Contact
-
-### Importer
-![](http://imgwxl.com/a/2021-10-21-12:56:11.png)
+## Importer
 
 The store owner needs to run the importer first, which will parse the existing wishlist members data and normalize the data in the Autonami wishlist member specific table.
+![](http://imgwxl.com/a/2021-10-21-12:56:11.png)
+
 After that you will see the following WLM integrated features:
 
 * Filters 
