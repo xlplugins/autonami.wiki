@@ -63,27 +63,11 @@ This integration adds a rule
 ## Merge Tags
 This integration has 6 merge tags that come as per their events.
 
-**Membership Level Name**
-* User Added to Membership Level
-* User Removed from Membership Level
-* User Cancelled from Membership Level
-* User Membership Level Expired
+* Membership Level Name {{wlm_membership_level_name}}
+* Membership Level ID {{wlm_membership_level_id}}
+* Membership Level Expire Date
+* Registration Form ID
+* Registration Form Title
+* Registration Form Fields
 
-**Membership Level ID**
-* User Added to Membership Level
-* User Removed from Membership Level
-* User Cancelled from Membership Level
-* User Membership Level Expired
-
-**Membership Level Expire Date**
-* User Membership Level Expired
-
-**Registration Form ID**
-* User Submits a Registration Form
-
-**Registration Form Title**
-* User Submits a Registration Form
-
-**Registration Form Fields**
-* User Submits a Registration Form
-
+![](http://imgwxl.com/a/2021-10-21-15:02:24.png)
