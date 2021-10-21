@@ -7,8 +7,8 @@ After that you will see the following WLM integrated features:
 
 ## Filters 
 We have 4 filters. Which can be used in contact filtering, audiences etc.
-* Member Level
-* Level Status
+* Membership Level
+* Membership Status
 * Registration Date
 * Expiration Date
 
