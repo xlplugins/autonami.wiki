@@ -5,21 +5,25 @@ The store owner needs to run the importer first, which will parse the existing w
 
 After that you will see the following WLM integrated features:
 
-* Filters 
+## Filters 
+We have 4 filters. Which can be used in contact filtering, audiences etc.
+
 ![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
-
-* Export Contacts
-![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
-
-* Single Contact tab
-![](http://imgwxl.com/a/2021-10-21-13:45:38.png)
-
-### 4 filters - can be used in contact filtering, audiences etc.
 
 * Member Level
 * Level Status
 * Registration Date
 * Expiration Date
+
+
+## Export Contacts
+![](http://imgwxl.com/a/2021-10-21-13:12:59.png)
+
+## Single Contact tab
+![](http://imgwxl.com/a/2021-10-21-13:45:38.png)
+
+### 
+
 
 
 ### Exported data view
