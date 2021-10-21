@@ -11,6 +11,7 @@ We have 4 filters. Which can be used in contact filtering, audiences etc.
 * Level Status
 * Registration Date
 * Expiration Date
+
 ![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
 
 
