@@ -70,4 +70,4 @@ This integration has 6 merge tags that come as per their events.
 * Registration Form Title
 * Registration Form Fields
 
-![](http://imgwxl.com/a/2021-10-21-15:02:24.png)
+![](http://imgwxl.com/a/2021-10-21-15:48:12.png)
