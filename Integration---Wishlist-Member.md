@@ -7,13 +7,11 @@ After that you will see the following WLM integrated features:
 
 ## Filters 
 We have 4 filters. Which can be used in contact filtering, audiences etc.
-
-![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
-
 * Member Level
 * Level Status
 * Registration Date
 * Expiration Date
+![](http://imgwxl.com/a/2021-10-21-12:50:50.png)
 
 
 ## Export Contacts
