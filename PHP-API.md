@@ -157,6 +157,14 @@ Unsubscribe Contact
 	 */
 	$crm_contact->unsubscribe();
 
+Get contact status
+
+	/**
+	 * Get contact status
+	 * 1 - Subscribed, 2 - Unsubscribed, 3 - Unverified, 4 - Bounced
+	 */
+	$crm_contact->get_display_status();
+
 Get all Tags
 
 	/**
