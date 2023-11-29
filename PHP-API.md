@@ -249,4 +249,4 @@ Fetch Contacts
 		$contacts = BWFCRM_Contact::get_contacts_by_audience( 'audience1' );
 	}
 
-### For any other queries, write to us at https://buildwoofunnels.com/support/
+### For any other queries, write to us at https://funnelkit.com/support/
